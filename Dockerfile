@@ -1,4 +1,4 @@
-FROM php:8.3.37-fpm-trixie
+FROM php:8.3.38-fpm-trixie
 
 COPY php-run /etc/service/php-fpm/run
 COPY run.sh /run.sh
